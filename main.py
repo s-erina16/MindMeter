@@ -1,0 +1,1 @@
+print("MindMeter project started")
